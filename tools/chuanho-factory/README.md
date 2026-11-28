@@ -89,8 +89,8 @@ dùng được. Chỉ nhạc và hình: không xin ủng hộ, không kêu gọi
 
 **Đề xuất (chờ chủ dự án duyệt), không làm trong việc này:** Tiểu Đệ chạy trên máy chủ, nên PC đẩy thư mục `videos/`
 lên một thư mục nhận của Tiểu Đệ (rsync như `upload-music.sh`), rồi `tieu-de-next/scripts/post-short.ts` thêm chế độ
-`--chuanho` giống `--miu`: lấy video chưa đăng cũ nhất, dùng `title` và `tags` của file JSON, đăng lên các kênh như
-short thường, ghi lại đã đăng trong sổ của Tiểu Đệ, và chú thích bài đăng cũng không được có lời xin ủng hộ (quy tắc
+`--chuanho` theo cùng cách các chế độ đăng short sẵn có: lấy video chưa đăng cũ nhất, dùng `title` và `tags` của file
+JSON, đăng lên các kênh như short thường, ghi lại đã đăng trong sổ của Tiểu Đệ, và chú thích bài đăng cũng không được có lời xin ủng hộ (quy tắc
 "chỉ nhạc và hình" của Chùa Nhỏ khác lệ thường của Tiểu Đệ). Bản bị gỡ (`reject`) có video dùng nó thì không đăng.
 
 ## Gỡ bản
