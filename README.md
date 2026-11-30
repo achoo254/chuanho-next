@@ -1,5 +1,7 @@
 # Chùa Nhỏ
 
+> **Đã dừng vận hành từ 30/11/2026.** `chuanho.hoandat.com` trả `410 Gone` ở mọi đường dẫn; dịch vụ, database và thư mục chạy trên máy chủ đã gỡ, các workflow CI/deploy đã bỏ. Các phần cài đặt, vận hành và deploy bên dưới chỉ còn là tài liệu lịch sử, không dùng cho app đang chạy. Repo giữ công khai để tham khảo; ai muốn có thể fork và phát triển tiếp theo giấy phép của repo.
+
 Thư mục repo: `chuanho-next` (tên hiển thị lấy từ [`brand.config.json`](brand.config.json), không có hậu tố `-next`).
 Sẽ chạy tại `https://chuanho.hoandat.com`, thuộc tầng giải trí của hệ sinh thái hoandat.com.
 
